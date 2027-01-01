@@ -1,5 +1,5 @@
 {
-  "date_calcul": "2026-12-31",
+  "date_calcul": "2027-01-01",
   "dernier_mois": "2026-12",
   "quadrant_id": "boom_inflationniste",
   "quadrant": "Croissance inflationniste",
@@ -7,8 +7,8 @@
   "actif_roi": "Or, valeurs de rareté",
   "exclu": "obligations",
   "allocations": "Or, valeurs de rareté, matières premières, immobilier. À retirer : obligations longues.",
-  "ecart_croissance_pct": 20.74,
-  "ecart_inflation_pct": 58.98,
+  "ecart_croissance_pct": 19.81,
+  "ecart_inflation_pct": 64.03,
   "changement_detecte": false,
   "quadrant_precedent": "Croissance inflationniste",
   "transitions": [
